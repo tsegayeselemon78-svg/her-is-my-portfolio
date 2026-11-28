@@ -251,14 +251,16 @@ footer {
 
   header p {
     font-size: 1rem;
-    .contact-form {
+  }
+}
+
+.contact-form {
   max-width: 600px;
   margin-top: 25px;
   display: flex;
   flex-direction: column;
   gap: 15px;
 }
-
 .contact-form input,
 .contact-form textarea {
   width: 100%;
@@ -292,6 +294,4 @@ footer {
 
 .contact-form button:hover {
   background-color: green;
-}
-  }
 }
